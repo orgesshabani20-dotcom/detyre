@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="sW62A4,t^y`_Yo*;+J?D" x="213" y="-46"><statement name="HANDLER"><block type="device_show_leds" id="Z7H[%2xO{)P]fnAN7S}G"><field name="LEDS">`
+        # # # # # 
+        # . # . # 
+        # # # # # 
+        # . . . # 
+        # # # # #
+        `</field></block></statement></block><block type="pxt-on-start" id="i1$jJ@L!!uo`[Z%;QU::" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="1*zeQcKQzel}-R*m8E9*"><field name="LEDS">`
+        # # # # # 
+        # . # . # 
+        # # # # # 
+        # . . . # 
+        # # # # #
+        `</field></block></statement></block><block type="device_button_event" id="/m^M^1lhG/PcVBpmWg8Z" x="-40" y="320"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="basic_show_icon" id="jHx$w~Z:l$;M]+Rl|Ok1"><field name="i">IconNames.Yes</field></block></statement></block><block type="device_button_event" id="!xF^n7C%=~;d=D(]-m?*" x="203" y="342"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="basic_show_icon" id="gp,iNPF2NLONktY4@@l8"><field name="i">IconNames.Square</field><next><block type="basic_show_icon" id="EV+lJ0=0VvK/unr}DG_y"><field name="i">IconNames.Target</field><next><block type="basic_show_icon" id="5k~U6mgX1~Hhv{D~zsP4"><field name="i">IconNames.Diamond</field><next><block type="basic_show_icon" id="SDmG=z9pB?%7}j}P}?Xt"><field name="i">IconNames.SmallDiamond</field><next><block type="music_playable_play" id="VXVC;T}{HjMK-8bM-gLU"><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="music_string_playable" id="$[3!c8BUVx[sgQAvn=iy"><value name="melody"><shadow type="melody_editor" id="JuMZLbVU*v^-[LSEdm)/"><field name="melody">"E D F C B G F D "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="L3]V^utfG2e#-:d^:9L8"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value></block></next></block></next></block></next></block></next></block></statement></block></xml>
